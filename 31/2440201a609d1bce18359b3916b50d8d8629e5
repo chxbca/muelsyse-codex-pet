@@ -1,0 +1,19 @@
+install-macos.command
+  s_5f1d52ca38ee68::t_51f1f2c0da1d42 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "312440201a609d1bce18359b3916b50d8d8629e5",
+  "prompts": {},
+  "sessions": {
+    "s_5f1d52ca38ee68": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019f6506-adf7-7030-b22f-cd809a0ead1e",
+        "model": "gpt-5.6-sol"
+      },
+      "human_author": "chxbca <272141735@qq.com>"
+    }
+  }
+}
